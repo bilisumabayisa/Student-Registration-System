@@ -1,0 +1,120 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h4 class="fw-bold mb-0"><i class="bi bi-book me-2"></i>Course Catalog</h4>
+  {% if request.user.role in 'admin,registrar' %}
+  <a href="{% url 'courses:course_create' %}" class="btn btn-sm text-white" style="background:var(--srs-primary)">
+    <i class="bi bi-plus me-1"></i>Add Course
+  </a>
+  {% endif %}
+</div>
+
+<!-- Filter bar -->
+<div class="card mb-3">
+  <div class="card-body">
+    <form method="get" class="row g-2 align-items-end">
+      <div class="col-md-4">
+        <input type="text" name="q" class="form-control" placeholder="Search code or title..." value="{{ q }}">
+      </div>
+      <div class="col-md-3">
+        <select name="dept" class="form-select">
+          <option value="">All Departments</option>
+          {% for d in departments %}<option value="{{ d.code }}" {% if dept == d.code %}selected{% endif %}>{{ d.name }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-md-3">
+        <select name="term" class="form-select">
+          <option value="">Select Term (for sections)</option>
+          {% for t in terms %}<option value="{{ t.pk }}" {% if selected_term == t.pk|stringformat:"s" %}selected{% endif %}>{{ t.name }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-md-2">
+        <button type="submit" class="btn btn-primary w-100"><i class="bi bi-search me-1"></i>Search</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Results -->
+{% if sections %}
+<div class="card mb-4">
+  <div class="card-header bg-white py-3"><h6 class="mb-0 fw-bold">Available Sections</h6></div>
+  <div class="table-responsive">
+    <table class="table table-hover mb-0">
+      <thead class="table-light"><tr><th>Code</th><th>Title</th><th>Section</th><th>Instructor</th><th>Schedule</th><th>Seats</th><th>Credits</th><th></th></tr></thead>
+      <tbody>
+        {% for sec in sections %}
+        <tr>
+          <td class="fw-semibold">{{ sec.course.code }}</td>
+          <td>{{ sec.course.title }}</td>
+          <td>{{ sec.section_code }}</td>
+          <td><small>{{ sec.instructor.get_full_name|default:"TBA" }}</small></td>
+          <td><small>{{ sec.get_day_of_week_display }} {{ sec.start_time|time:"H:i" }}–{{ sec.end_time|time:"H:i" }}</small></td>
+          <td>
+            {% if sec.is_full %}
+              <span class="badge bg-danger">Full</span>
+              <small class="text-muted d-block">Waitlist: {{ sec.waitlist_count }}</small>
+            {% else %}
+              <span class="badge bg-success">{{ sec.available_seats }} open</span>
+            {% endif %}
+          </td>
+          <td>{{ sec.course.credit_hours }} cr</td>
+          <td>
+            {% if request.user.role == 'student' %}
+            <a href="{% url 'enrollment:add_to_cart' sec.pk %}" class="btn btn-sm btn-outline-primary">
+              <i class="bi bi-cart-plus"></i> Add
+            </a>
+            {% endif %}
+            {% if request.user.role in 'admin,registrar' %}
+            <a href="{% url 'enrollment:class_roster' sec.pk %}" class="btn btn-sm btn-outline-secondary">Roster</a>
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}
+
+<div class="row g-3">
+  {% for course in page_obj %}
+  <div class="col-md-6 col-lg-4">
+    <div class="card h-100 p-3">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <span class="badge text-white" style="background:var(--srs-primary)">{{ course.code }}</span>
+        <span class="badge bg-light text-dark">{{ course.credit_hours }} credits</span>
+      </div>
+      <h6 class="fw-bold mb-1">{{ course.title }}</h6>
+      <p class="text-muted small mb-2">{{ course.description|truncatechars:100 }}</p>
+      <div class="mt-auto">
+        <small class="text-muted d-block mb-1"><i class="bi bi-buildings me-1"></i>{{ course.department.name }}</small>
+        {% if course.prerequisites.exists %}
+        <small class="text-warning d-block"><i class="bi bi-exclamation-circle me-1"></i>
+          Prerequisites: {% for p in course.prerequisites.all %}{{ p.code }}{% if not forloop.last %}, {% endif %}{% endfor %}
+        </small>
+        {% endif %}
+        <div class="mt-2 d-flex gap-2">
+          <a href="{% url 'courses:course_detail' course.pk %}" class="btn btn-sm btn-outline-primary flex-fill">Details</a>
+          {% if request.user.role in 'admin,registrar' %}
+          <a href="{% url 'courses:course_edit' course.pk %}" class="btn btn-sm btn-outline-secondary">Edit</a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+  {% empty %}
+  <div class="col-12 text-center text-muted py-5">
+    <i class="bi bi-search fs-2 d-block mb-2"></i>No courses found.
+  </div>
+  {% endfor %}
+</div>
+
+{% if page_obj.has_other_pages %}
+<nav class="mt-4"><ul class="pagination justify-content-center">
+  {% if page_obj.has_previous %}<li class="page-item"><a class="page-link" href="?page={{ page_obj.previous_page_number }}&q={{ q }}&dept={{ dept }}">‹</a></li>{% endif %}
+  <li class="page-item disabled"><span class="page-link">{{ page_obj.number }}/{{ page_obj.paginator.num_pages }}</span></li>
+  {% if page_obj.has_next %}<li class="page-item"><a class="page-link" href="?page={{ page_obj.next_page_number }}&q={{ q }}&dept={{ dept }}">›</a></li>{% endif %}
+</ul></nav>
+{% endif %}
+{% endblock %}

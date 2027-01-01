@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <div>
+    <h4 class="fw-bold mb-0">{{ section.course.code }} – Section {{ section.section_code }}</h4>
+    <p class="text-muted mb-0">{{ section.term.name }} | {{ section.get_day_of_week_display }} {{ section.start_time|time:"H:i" }}–{{ section.end_time|time:"H:i" }}</p>
+  </div>
+  {% if request.user.role in 'admin,registrar' %}
+  <a href="{% url 'courses:section_edit' section.pk %}" class="btn btn-sm btn-outline-secondary">Edit Section</a>
+  {% endif %}
+</div>
+<div class="row g-4">
+  <div class="col-md-4">
+    <div class="card p-4">
+      <h6 class="fw-bold mb-3 text-muted text-uppercase small">Section Details</h6>
+      <table class="table table-sm mb-0">
+        <tr><th>Course</th><td>{{ section.course.code }} – {{ section.course.title }}</td></tr>
+        <tr><th>Instructor</th><td>{{ section.instructor.get_full_name|default:"TBA" }}</td></tr>
+        <tr><th>Classroom</th><td>{{ section.classroom|default:"TBA" }}</td></tr>
+        <tr><th>Capacity</th><td>{{ section.enrolled_count }}/{{ section.max_capacity }}</td></tr>
+        <tr><th>Waitlisted</th><td>{{ section.waitlist_count }}</td></tr>
+        <tr><th>Reg. Window</th><td><small>{{ section.effective_reg_start|date:"M d H:i" }} – {{ section.effective_reg_end|date:"M d H:i" }}</small></td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="col-md-8">
+    <div class="card">
+      <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+        <h6 class="mb-0 fw-bold"><i class="bi bi-people me-2"></i>Enrolled Students ({{ enrollments|length }})</h6>
+        <a href="{% url 'enrollment:class_roster' section.pk %}" class="btn btn-sm btn-outline-primary">Full Roster</a>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-sm mb-0">
+          <thead class="table-light"><tr><th>Student ID</th><th>Name</th><th>Status</th></tr></thead>
+          <tbody>
+            {% for enr in enrollments %}
+            <tr>
+              <td>{{ enr.student.student_id }}</td>
+              <td>{{ enr.student.user.get_full_name }}</td>
+              <td><span class="badge badge-status-{{ enr.status }}">{{ enr.get_status_display }}</span></td>
+            </tr>
+            {% empty %}
+            <tr><td colspan="3" class="text-center text-muted py-3">No enrollments yet.</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-7">
+    <h4 class="fw-bold mb-4"><i class="bi bi-person-plus me-2"></i>Manual Enrollment</h4>
+    <div class="card p-4">
+      <form method="post">
+        {% csrf_token %}
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Student ID</label>
+          <input type="text" name="student_id" class="form-control" placeholder="e.g. STU2024001" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Section</label>
+          <select name="section_id" class="form-select" required>
+            <option value="">— Select a section —</option>
+            {% for s in sections %}
+            <option value="{{ s.pk }}">{{ s.course.code }}-{{ s.section_code }} | {{ s.term.name }} | {{ s.get_day_of_week_display }} {{ s.start_time|time:"H:i" }} ({{ s.enrolled_count }}/{{ s.max_capacity }})</option>
+            {% endfor %}
+          </select>
+        </div>
+        <p class="text-muted small"><i class="bi bi-info-circle me-1"></i>Manual enrollment bypasses the registration window but still enforces prerequisites, conflicts, and holds.</p>
+        <button type="submit" class="btn text-white w-100" style="background:var(--srs-primary)">
+          <i class="bi bi-check2-circle me-2"></i>Enroll Student
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,100 @@
+{% extends 'base.html' %}
+{% block content %}
+<h4 class="fw-bold mb-4">Welcome back, {{ request.user.first_name }} 👋</h4>
+
+{% if holds %}
+<div class="alert alert-danger d-flex align-items-center mb-4">
+  <i class="bi bi-exclamation-triangle-fill me-2"></i>
+  <div>
+    <strong>Registration Blocked.</strong> You have {{ holds|length }} active hold(s):
+    {% for hold in holds %}<span class="badge bg-danger ms-1">{{ hold.get_hold_type_display }}</span>{% endfor %}
+    — Contact the Registrar to resolve.
+  </div>
+</div>
+{% endif %}
+
+<!-- Stats -->
+<div class="row g-3 mb-4">
+  <div class="col-sm-6 col-lg-3">
+    <div class="card p-3 stat-card">
+      <div class="d-flex align-items-center gap-3">
+        <div class="stat-icon" style="background:#dbeafe"><i class="bi bi-book text-primary"></i></div>
+        <div><div class="fs-4 fw-bold">{{ enrollments|length }}</div><small class="text-muted">Active Courses</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3">
+    <div class="card p-3 stat-card">
+      <div class="d-flex align-items-center gap-3">
+        <div class="stat-icon" style="background:#d1fae5"><i class="bi bi-patch-check text-success"></i></div>
+        <div><div class="fs-4 fw-bold">{{ profile.level }}</div><small class="text-muted">Academic Level</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3">
+    <div class="card p-3 stat-card">
+      <div class="d-flex align-items-center gap-3">
+        <div class="stat-icon" style="background:#fef3c7"><i class="bi bi-buildings text-warning"></i></div>
+        <div><div class="fs-5 fw-bold">{{ profile.department.code|default:"—" }}</div><small class="text-muted">Department</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 col-lg-3">
+    <div class="card p-3 stat-card">
+      <div class="d-flex align-items-center gap-3">
+        <div class="stat-icon" style="background:#ede9fe"><i class="bi bi-person-badge text-purple" style="color:#7c3aed"></i></div>
+        <div><div class="fs-6 fw-bold">{{ profile.student_id }}</div><small class="text-muted">Student ID</small></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Current Enrollments -->
+<div class="card">
+  <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
+    <h6 class="mb-0 fw-bold"><i class="bi bi-calendar3 me-2"></i>Current Enrollments</h6>
+    <div class="d-flex gap-2">
+      <a href="{% url 'courses:catalog' %}" class="btn btn-sm btn-outline-primary"><i class="bi bi-search me-1"></i>Browse Courses</a>
+      <a href="{% url 'enrollment:cart' %}" class="btn btn-sm text-white" style="background:var(--srs-primary)"><i class="bi bi-cart me-1"></i>Cart</a>
+    </div>
+  </div>
+  <div class="card-body p-0">
+    {% if enrollments %}
+    <div class="table-responsive">
+      <table class="table table-hover mb-0">
+        <thead class="table-light"><tr><th>Course</th><th>Section</th><th>Schedule</th><th>Instructor</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          {% for enr in enrollments %}
+          <tr>
+            <td>
+              <div class="fw-semibold">{{ enr.section.course.code }}</div>
+              <small class="text-muted">{{ enr.section.course.title }}</small>
+            </td>
+            <td>{{ enr.section.section_code }}</td>
+            <td>
+              <small>{{ enr.section.get_day_of_week_display }}<br>{{ enr.section.start_time|time:"H:i" }}–{{ enr.section.end_time|time:"H:i" }}</small>
+            </td>
+            <td><small>{{ enr.section.instructor.get_full_name|default:"TBA" }}</small></td>
+            <td>
+              <span class="badge badge-status-{{ enr.status }}">{{ enr.get_status_display }}</span>
+              {% if enr.status == 'waitlisted' %}<small class="text-muted d-block">#{{ enr.waitlist_position }}</small>{% endif %}
+            </td>
+            <td>
+              {% if enr.status == 'enrolled' %}
+              <a href="{% url 'enrollment:drop_course' enr.pk %}" class="btn btn-sm btn-outline-danger">Drop</a>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="text-center py-5 text-muted">
+      <i class="bi bi-calendar-x fs-2 d-block mb-2"></i>
+      No active enrollments. <a href="{% url 'courses:catalog' %}">Browse the catalog</a> to register.
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

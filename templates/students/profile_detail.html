@@ -1,0 +1,119 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h4 class="fw-bold mb-0"><i class="bi bi-person-badge me-2"></i>{{ profile.user.get_full_name }}</h4>
+  <div class="d-flex gap-2">
+    {% if request.user == profile.user %}
+    <a href="{% url 'students:profile_edit' %}" class="btn btn-sm btn-outline-primary"><i class="bi bi-pencil me-1"></i>Edit</a>
+    <a href="{% url 'students:upload_document' %}" class="btn btn-sm btn-outline-secondary"><i class="bi bi-upload me-1"></i>Upload Document</a>
+    {% else %}
+    <a href="{% url 'students:manage_holds' profile.student_id %}" class="btn btn-sm btn-outline-warning"><i class="bi bi-lock me-1"></i>Manage Holds</a>
+    {% endif %}
+  </div>
+</div>
+
+<div class="row g-4">
+  <!-- Left column -->
+  <div class="col-lg-4">
+    <div class="card p-4 mb-3">
+      <div class="text-center mb-3">
+        <div class="rounded-circle mx-auto mb-2 d-flex align-items-center justify-content-center" style="width:72px;height:72px;background:#e0e7ff">
+          <i class="bi bi-person-fill" style="font-size:2rem;color:var(--srs-primary)"></i>
+        </div>
+        <h6 class="fw-bold mb-0">{{ profile.user.get_full_name }}</h6>
+        <p class="text-muted small mb-1">{{ profile.user.email }}</p>
+        <span class="badge me-1" style="background:var(--srs-primary)">{{ profile.student_id }}</span>
+        <span class="badge {% if profile.enrollment_status == 'active' %}bg-success{% else %}bg-secondary{% endif %}">
+          {{ profile.get_enrollment_status_display }}
+        </span>
+      </div>
+      {% if profile.has_hold %}
+      <div class="alert alert-danger py-2 small">
+        <i class="bi bi-exclamation-triangle me-1"></i>
+        {% for hold in holds %}{% if hold.is_active %}<span class="d-block">{{ hold.get_hold_type_display }}: {{ hold.reason|truncatechars:50 }}</span>{% endif %}{% endfor %}
+      </div>
+      {% endif %}
+      <table class="table table-sm mb-0">
+        <tr><th class="text-muted">Program</th><td>{{ profile.program.name|default:"—" }}</td></tr>
+        <tr><th class="text-muted">Department</th><td>{{ profile.department.name|default:"—" }}</td></tr>
+        <tr><th class="text-muted">Level</th><td>{{ profile.get_level_display }}</td></tr>
+        <tr><th class="text-muted">Gender</th><td>{{ profile.get_gender_display|default:"—" }}</td></tr>
+        <tr><th class="text-muted">Nationality</th><td>{{ profile.nationality|default:"—" }}</td></tr>
+        <tr><th class="text-muted">Phone</th><td>{{ profile.phone_number|default:"—" }}</td></tr>
+        <tr><th class="text-muted">Address</th><td>{{ profile.city }}, {{ profile.country }}</td></tr>
+        <tr><th class="text-muted">Admitted</th><td>{{ profile.admission_date|date:"M Y" }}</td></tr>
+      </table>
+    </div>
+
+    <!-- Emergency Contacts -->
+    <div class="card p-3">
+      <h6 class="fw-bold mb-2 small text-muted text-uppercase">Emergency Contacts</h6>
+      {% for c in contacts %}
+      <div class="border-bottom pb-2 mb-2">
+        <div class="fw-semibold small">{{ c.full_name }} <span class="text-muted">({{ c.relationship }})</span></div>
+        <div class="small text-muted">{{ c.phone }}</div>
+      </div>
+      {% empty %}<p class="text-muted small mb-0">No emergency contacts on file.</p>{% endfor %}
+    </div>
+  </div>
+
+  <!-- Right column -->
+  <div class="col-lg-8">
+    <!-- Documents -->
+    <div class="card mb-3">
+      <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+        <h6 class="mb-0 fw-bold"><i class="bi bi-file-earmark me-2"></i>Documents</h6>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-sm mb-0">
+          <thead class="table-light"><tr><th>Type</th><th>Uploaded</th><th>Status</th><th>Notes</th>
+            {% if request.user.role in 'admin,registrar' %}<th></th>{% endif %}
+          </tr></thead>
+          <tbody>
+            {% for doc in documents %}
+            <tr>
+              <td>{{ doc.get_doc_type_display }}</td>
+              <td><small>{{ doc.uploaded_at|date:"M d, Y" }}</small></td>
+              <td><span class="badge {% if doc.status == 'approved' %}bg-success{% elif doc.status == 'rejected' %}bg-danger{% else %}bg-warning text-dark{% endif %}">{{ doc.status }}</span></td>
+              <td><small>{{ doc.notes|default:"—" }}</small></td>
+              {% if request.user.role in 'admin,registrar' %}
+              <td><a href="{% url 'students:review_document' doc.pk %}" class="btn btn-sm btn-outline-secondary">Review</a></td>
+              {% endif %}
+            </tr>
+            {% empty %}<tr><td colspan="5" class="text-center text-muted py-3">No documents uploaded.</td></tr>{% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Pending Change Requests -->
+    {% if change_requests %}
+    <div class="card">
+      <div class="card-header bg-white py-3">
+        <h6 class="mb-0 fw-bold text-warning"><i class="bi bi-clock-history me-2"></i>Pending Change Requests</h6>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-sm mb-0">
+          <thead class="table-light"><tr><th>Field</th><th>Current</th><th>Requested</th><th>Date</th>
+            {% if request.user.role in 'admin,registrar' %}<th></th>{% endif %}
+          </tr></thead>
+          <tbody>
+            {% for cr in change_requests %}
+            <tr>
+              <td>{{ cr.field_name }}</td>
+              <td>{{ cr.current_value }}</td>
+              <td><strong>{{ cr.requested_value }}</strong></td>
+              <td><small>{{ cr.requested_at|date:"M d, Y" }}</small></td>
+              {% if request.user.role in 'admin,registrar' %}
+              <td><a href="{% url 'students:review_change_request' cr.pk %}" class="btn btn-sm btn-outline-primary">Review</a></td>
+              {% endif %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,476 @@
+INFO 2026-11-11 05:41:53,124 apps 19620 3712 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 05:42:59,945 apps 1080 16380 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:32,460 apps 16516 3308 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:34,341 apps 21180 21380 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:36,047 apps 12212 6004 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:37,720 apps 7452 12832 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:39,230 apps 20232 13984 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:40,858 apps 20804 3124 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:42,552 apps 19232 1648 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:49,181 apps 21164 4568 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:40:56,541 apps 15332 20584 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:41:02,141 apps 15720 15728 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:41:03,126 apps 14156 20012 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:41:03,147 autoreload 14156 20012 Watching for file changes with StatReloader
+WARNING 2026-11-11 06:41:21,704 log 14156 19936 Not Found: /dashboard/
+WARNING 2026-11-11 06:41:21,781 log 14156 19936 Not Found: /favicon.ico
+WARNING 2026-11-11 06:47:35,274 log 14156 21272 Not Found: /dashboard/
+WARNING 2026-11-11 06:49:07,567 log 14156 21272 Not Found: /dashboard
+WARNING 2026-11-11 06:49:40,226 log 14156 12256 Not Found: /dashboard/
+WARNING 2026-11-11 06:49:40,311 log 14156 12256 Not Found: /favicon.ico
+INFO 2026-11-11 06:50:59,290 apps 4052 13200 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:00,739 apps 18296 12020 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:02,095 apps 5048 20884 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:03,478 apps 13268 8760 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:04,829 apps 15192 7324 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:06,187 apps 8336 8396 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:07,567 apps 18772 5536 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:09,090 apps 10416 756 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:10,452 apps 20792 14440 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:11,520 apps 8256 20668 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:12,417 apps 15924 7960 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 06:51:12,431 autoreload 15924 7960 Watching for file changes with StatReloader
+WARNING 2026-11-11 06:51:34,581 log 14156 12256 Not Found: /dashboard/
+WARNING 2026-11-11 06:56:39,338 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:43,064 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:47,276 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:47,676 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:47,870 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:48,045 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:48,219 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:48,434 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:48,601 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:48,804 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:49,038 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:49,262 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:49,460 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:49,657 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:49,870 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:50,090 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:50,315 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:50,651 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:50,875 log 14156 21832 Not Found: /dashboard
+WARNING 2026-11-11 06:56:51,095 log 14156 21832 Not Found: /dashboard
+INFO 2026-11-11 07:00:46,254 apps 21064 13116 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 07:00:47,270 apps 21044 21096 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 07:00:47,298 autoreload 21044 21096 Watching for file changes with StatReloader
+WARNING 2026-11-11 07:01:09,504 log 21044 20536 Not Found: /dashboard/
+ERROR 2026-11-11 07:13:38,482 log 21044 5700 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(email=email, password=password)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+INFO 2026-11-11 07:31:30,558 autoreload 15924 7960 C:\Users\Mesay Computer\SRS\apps\students\views.py changed, reloading.
+
+INFO 2026-11-11 07:31:30,603 autoreload 21044 21096 C:\Users\Mesay Computer\SRS\apps\students\views.py changed, reloading.
+INFO 2026-11-11 07:31:32,164 apps 21048 18844 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 07:31:32,175 apps 19936 4680 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 07:31:32,189 autoreload 21048 18844 Watching for file changes with StatReloader
+INFO 2026-11-11 07:31:32,254 autoreload 19936 4680 Watching for file changes with StatReloader
+INFO 2026-11-11 07:31:32,343 apps 21556 22988 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-11 07:31:32,376 autoreload 21556 22988 Watching for file changes with StatReloader
+ERROR 2026-11-11 07:31:55,671 log 19936 21944 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(email=email, password=password)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+ERROR 2026-11-11 07:32:48,744 log 19936 21944 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(email=email, password=password)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+INFO 2026-11-13 01:43:48,921 apps 3824 964 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 01:43:49,944 apps 740 2192 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 01:43:49,961 autoreload 740 2192 Watching for file changes with StatReloader
+WARNING 2026-11-13 01:44:04,774 log 740 16772 Not Found: /dashboard/
+WARNING 2026-11-13 01:44:04,856 log 740 16772 Not Found: /favicon.ico
+ERROR 2026-11-13 01:45:05,912 log 740 16772 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(email=email, password=password)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+INFO 2026-11-13 03:09:13,444 autoreload 740 2192 C:\Users\Mesay Computer\SRS\apps\students\views.py changed, reloading.
+INFO 2026-11-13 03:09:14,950 apps 11144 10264 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 03:09:14,979 autoreload 11144 10264 Watching for file changes with StatReloader
+INFO 2026-11-13 03:10:38,995 apps 11460 7496 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 03:10:40,015 apps 7036 3964 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 03:10:40,033 autoreload 7036 3964 Watching for file changes with StatReloader
+INFO 2026-11-13 03:12:48,055 apps 16768 15792 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 03:12:49,620 apps 7800 7044 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 03:12:49,651 autoreload 7800 7044 Watching for file changes with StatReloader
+INFO 2026-11-13 03:16:17,595 apps 14792 4024 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 03:16:19,277 apps 7600 8276 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 03:16:19,301 autoreload 7600 8276 Watching for file changes with StatReloader
+INFO 2026-11-13 04:46:15,625 apps 7548 2888 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 04:46:19,365 apps 10192 7864 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 04:46:19,430 autoreload 10192 7864 Watching for file changes with StatReloader
+INFO 2026-11-13 04:58:54,341 apps 12196 13148 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:05:33,602 apps 12040 8608 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:05:37,238 apps 4524 17736 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:05:41,132 apps 9384 17724 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:05:44,784 apps 2192 5916 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:05:48,404 apps 17696 17968 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:05:51,877 apps 17108 19136 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:05:55,889 apps 268 14636 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:05:59,978 apps 5384 17932 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:06:04,206 apps 18596 9548 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:06:07,394 apps 17576 716 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:06:09,736 apps 13148 6520 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:06:09,779 autoreload 13148 6520 Watching for file changes with StatReloader
+WARNING 2026-11-13 05:08:52,748 log 13148 19152 Not Found: /dashboard/
+WARNING 2026-11-13 05:08:52,920 log 13148 19152 Not Found: /favicon.ico
+ERROR 2026-11-13 05:10:52,218 log 13148 16780 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(email=email, password=password)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+ERROR 2026-11-13 05:11:16,381 log 13148 16780 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(email=email, password=password)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+INFO 2026-11-13 05:12:44,328 autoreload 13148 6520 C:\Users\Mesay Computer\SRS\apps\accounts\forms.py changed, reloading.
+INFO 2026-11-13 05:12:49,459 apps 17556 11764 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:12:49,518 autoreload 17556 11764 Watching for file changes with StatReloader
+ERROR 2026-11-13 05:13:34,072 log 17556 10716 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(
+                ^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+ERROR 2026-11-13 05:13:40,661 log 17556 10716 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(
+                ^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+ERROR 2026-11-13 05:14:53,218 log 17556 19924 Internal Server Error: /auth/login/
+Traceback (most recent call last):
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\views.py", line 27, in login_view
+    if request.method == 'POST' and form.is_valid():
+                                    ^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 338, in full_clean
+    self._clean_form()
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\forms\forms.py", line 354, in _clean_form
+    cleaned_data = self.clean()
+                   ^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\SRS\apps\accounts\forms.py", line 24, in clean
+    self.user = authenticate(
+                ^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\helpers.py", line 747, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mesay Computer\AppData\Local\Programs\Python\Python311\Lib\site-packages\axes\backends.py", line 46, in authenticate
+    raise AxesBackendRequestParameterRequired(
+axes.exceptions.AxesBackendRequestParameterRequired: AxesBackend requires a request as an argument to authenticate
+INFO 2026-11-13 05:17:03,138 autoreload 17556 11764 C:\Users\Mesay Computer\SRS\srs_project\settings.py changed, reloading.
+INFO 2026-11-13 05:17:06,409 apps 3808 17688 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:17:06,498 autoreload 3808 17688 Watching for file changes with StatReloader
+INFO 2026-11-13 05:18:33,917 autoreload 3808 17688 C:\Users\Mesay Computer\SRS\srs_project\settings.py changed, reloading.
+INFO 2026-11-13 05:18:38,804 apps 17824 18512 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:18:38,873 autoreload 17824 18512 Watching for file changes with StatReloader
+INFO 2026-11-13 05:18:55,359 autoreload 17824 18512 C:\Users\Mesay Computer\SRS\apps\accounts\views.py changed, reloading.
+INFO 2026-11-13 05:19:00,212 apps 18836 12972 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-11-13 05:19:00,268 autoreload 18836 12972 Watching for file changes with StatReloader
+INFO 2026-11-13 05:21:43,658 database 18836 17020 AXES: User login failed, running database handler for failure.
+INFO 2026-11-13 05:21:43,658 database 18836 17020 AXES: Cleaned up 0 expired access attempts from database that were older than 2026-11-13 12:21:43.658587+00:00
+WARNING 2026-11-13 05:21:43,684 database 18836 17020 AXES: New login failure by {username: "********************", ip_address: "********************", user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36", path_info: "/auth/login/"}. Created new record in the database.
+INFO 2026-11-13 05:22:10,694 database 18836 17020 AXES: Successful login by {username: "********************", ip_address: "********************", user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36", path_info: "/auth/login/"}.
+INFO 2026-11-13 05:22:10,705 database 18836 17020 AXES: Cleaned up 0 expired access attempts from database that were older than 2026-11-13 12:22:10.694790+00:00
+INFO 2026-11-13 05:22:10,857 database 18836 17020 AXES: Reset 1 access attempts from database.
+INFO 2026-11-13 05:22:10,857 database 18836 17020 AXES: Deleted 1 failed login attempts by {username: "********************", ip_address: "********************", user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36", path_info: "/auth/login/"} from database.
+INFO 2026-12-15 22:42:16,377 apps 14888 15992 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-12-15 22:42:17,315 apps 12248 6448 AXES: BEGIN version 9.0.0, blocking by ip_address
+INFO 2026-12-15 22:42:17,338 autoreload 12248 6448 Watching for file changes with StatReloader
+WARNING 2026-12-15 22:46:35,316 log 12248 5272 Not Found: /dashboard/
+WARNING 2026-12-15 22:46:35,389 log 12248 5272 Not Found: /favicon.ico

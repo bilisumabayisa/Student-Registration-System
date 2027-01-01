@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h4 class="fw-bold mb-0"><i class="bi bi-calendar-range me-2"></i>Academic Terms</h4>
+  <a href="{% url 'courses:term_create' %}" class="btn btn-sm text-white" style="background:var(--srs-primary)">
+    <i class="bi bi-plus me-1"></i>New Term
+  </a>
+</div>
+<div class="card">
+  <div class="table-responsive">
+    <table class="table table-hover mb-0">
+      <thead class="table-light"><tr><th>Name</th><th>Code</th><th>Dates</th><th>Registration Window</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        {% for term in terms %}
+        <tr>
+          <td class="fw-semibold">{{ term.name }}</td>
+          <td><code>{{ term.code }}</code></td>
+          <td><small>{{ term.start_date|date:"M d, Y" }} – {{ term.end_date|date:"M d, Y" }}</small></td>
+          <td><small>{{ term.reg_start|date:"M d H:i" }} – {{ term.reg_end|date:"M d H:i" }}</small>
+            {% if term.is_registration_open %}<span class="badge bg-success ms-1">Open</span>{% endif %}
+          </td>
+          <td><span class="badge {% if term.status == 'active' %}bg-success{% elif term.status == 'upcoming' %}bg-info{% else %}bg-secondary{% endif %}">{{ term.get_status_display }}</span></td>
+          <td><a href="{% url 'courses:term_edit' term.pk %}" class="btn btn-sm btn-outline-secondary">Edit</a></td>
+        </tr>
+        {% empty %}<tr><td colspan="6" class="text-center text-muted py-4">No terms defined.</td></tr>{% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

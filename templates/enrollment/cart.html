@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% block content %}
+<h4 class="fw-bold mb-4"><i class="bi bi-cart3 me-2"></i>Registration Cart</h4>
+
+<div class="row g-4">
+  <div class="col-lg-8">
+    <div class="card">
+      <div class="card-header bg-white py-3">
+        <h6 class="mb-0">{{ items|length }} course(s) in cart
+          {% if cart.term %} — <span class="text-muted">{{ cart.term.name }}</span>{% endif %}
+        </h6>
+      </div>
+      {% if items %}
+      <div class="table-responsive">
+        <table class="table table-hover mb-0">
+          <thead class="table-light"><tr><th>Course</th><th>Section</th><th>Schedule</th><th>Room</th><th>Instructor</th><th></th></tr></thead>
+          <tbody>
+            {% for item in items %}
+            <tr>
+              <td>
+                <div class="fw-semibold">{{ item.section.course.code }}</div>
+                <small class="text-muted">{{ item.section.course.title }}</small>
+                <small class="d-block text-muted">{{ item.section.course.credit_hours }} credits</small>
+              </td>
+              <td>{{ item.section.section_code }}</td>
+              <td><small>{{ item.section.get_day_of_week_display }}<br>{{ item.section.start_time|time:"H:i" }}–{{ item.section.end_time|time:"H:i" }}</small></td>
+              <td><small>{{ item.section.classroom|default:"TBA" }}</small></td>
+              <td><small>{{ item.section.instructor.get_full_name|default:"TBA" }}</small></td>
+              <td>
+                <a href="{% url 'enrollment:remove_from_cart' item.pk %}" class="btn btn-sm btn-outline-danger">
+                  <i class="bi bi-trash"></i>
+                </a>
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <div class="card-footer bg-white d-flex justify-content-between align-items-center">
+        <a href="{% url 'courses:catalog' %}" class="btn btn-outline-secondary btn-sm">
+          <i class="bi bi-plus me-1"></i>Add More Courses
+        </a>
+        <form method="post" action="{% url 'enrollment:submit_cart' %}">
+          {% csrf_token %}
+          <button type="submit" class="btn text-white fw-semibold" style="background:var(--srs-primary)"
+            onclick="return confirm('Submit registration for {{ items|length }} course(s)?')">
+            <i class="bi bi-check2-circle me-2"></i>Submit Registration
+          </button>
+        </form>
+      </div>
+      {% else %}
+      <div class="text-center py-5 text-muted">
+        <i class="bi bi-cart-x fs-2 d-block mb-2"></i>
+        Your cart is empty. <a href="{% url 'courses:catalog' %}">Browse the course catalog</a> to add courses.
+      </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="col-lg-4">
+    <div class="card p-4">
+      <h6 class="fw-bold mb-3"><i class="bi bi-info-circle me-2"></i>Registration Info</h6>
+      <ul class="list-unstyled small text-muted">
+        <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Prerequisites are verified automatically</li>
+        <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Schedule conflicts are detected</li>
+        <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Full sections → automatic waitlist</li>
+        <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>You'll receive email confirmation</li>
+      </ul>
+      <hr>
+      <div class="d-flex justify-content-between small fw-semibold">
+        <span>Total Credits:</span>
+        <span>{% for item in items %}{{ item.section.course.credit_hours }}{% if not forloop.last %}+{% endif %}{% endfor %}</span>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

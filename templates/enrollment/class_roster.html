@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <div>
+    <h4 class="fw-bold mb-0">{{ section.course.code }} – {{ section.course.title }}</h4>
+    <p class="text-muted mb-0">{{ section.term.name }} | Section {{ section.section_code }} | {{ section.get_day_of_week_display }} {{ section.start_time|time:"H:i" }}–{{ section.end_time|time:"H:i" }}</p>
+  </div>
+  <span class="badge px-3 py-2 fs-6 {% if section.is_full %}bg-danger{% else %}bg-success{% endif %}">
+    {{ section.enrolled_count }} / {{ section.max_capacity }} enrolled
+  </span>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-8">
+    <div class="card">
+      <div class="card-header bg-white py-3">
+        <h6 class="mb-0 fw-bold"><i class="bi bi-people me-2"></i>Class Roster ({{ enrollments|length }})</h6>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-hover mb-0">
+          <thead class="table-light"><tr><th>#</th><th>Student ID</th><th>Name</th><th>Email</th><th>Department</th></tr></thead>
+          <tbody>
+            {% for enr in enrollments %}
+            <tr>
+              <td>{{ forloop.counter }}</td>
+              <td class="fw-semibold">{{ enr.student.student_id }}</td>
+              <td>{{ enr.student.user.get_full_name }}</td>
+              <td><small>{{ enr.student.user.email }}</small></td>
+              <td><small>{{ enr.student.department.code|default:"—" }}</small></td>
+            </tr>
+            {% empty %}<tr><td colspan="5" class="text-center text-muted py-3">No enrolled students.</td></tr>{% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    {% if waitlist %}
+    <div class="card">
+      <div class="card-header bg-white py-3">
+        <h6 class="mb-0 fw-bold text-warning"><i class="bi bi-clock me-2"></i>Waitlist ({{ waitlist|length }})</h6>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-sm mb-0">
+          <thead class="table-light"><tr><th>#</th><th>Student</th></tr></thead>
+          <tbody>
+            {% for enr in waitlist %}
+            <tr><td>{{ enr.waitlist_position }}</td><td>{{ enr.student.user.get_full_name }}<br><small>{{ enr.student.student_id }}</small></td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

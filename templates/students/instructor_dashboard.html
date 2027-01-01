@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<h4 class="fw-bold mb-4">Instructor Dashboard</h4>
+<div class="row g-3">
+  {% for section in sections %}
+  <div class="col-md-6 col-lg-4">
+    <div class="card p-4">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <span class="badge text-white" style="background:var(--srs-primary)">{{ section.term.code }}</span>
+        <span class="badge bg-light text-dark">{{ section.enrolled_count }}/{{ section.max_capacity }}</span>
+      </div>
+      <h6 class="fw-bold mb-0">{{ section.course.code }}</h6>
+      <p class="text-muted small mb-2">{{ section.course.title }}</p>
+      <p class="mb-1 small"><i class="bi bi-calendar3 me-1"></i>{{ section.get_day_of_week_display }} {{ section.start_time|time:"H:i" }}–{{ section.end_time|time:"H:i" }}</p>
+      <p class="mb-3 small"><i class="bi bi-geo-alt me-1"></i>{{ section.classroom|default:"Room TBA" }}</p>
+      <a href="{% url 'enrollment:class_roster' section.pk %}" class="btn btn-sm btn-outline-primary w-100">
+        <i class="bi bi-people me-1"></i>View Class Roster
+      </a>
+    </div>
+  </div>
+  {% empty %}
+  <div class="col-12">
+    <div class="card p-5 text-center text-muted">
+      <i class="bi bi-calendar-x fs-2 d-block mb-2"></i>No sections assigned for the current term.
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+{% block content %}
+<h4 class="fw-bold mb-4"><i class="bi bi-calendar3 me-2"></i>My Schedule</h4>
+
+<form method="get" class="d-flex gap-2 mb-4">
+  <select name="term" class="form-select form-select-sm w-auto">
+    <option value="">All Terms</option>
+    {% for term in terms %}<option value="{{ term.pk }}" {% if selected_term == term.pk|stringformat:"s" %}selected{% endif %}>{{ term.name }}</option>{% endfor %}
+  </select>
+  <button type="submit" class="btn btn-sm btn-outline-secondary">Filter</button>
+</form>
+
+{% if enrollments %}
+<div class="card">
+  <div class="table-responsive">
+    <table class="table table-hover mb-0">
+      <thead class="table-light">
+        <tr><th>Course</th><th>Section</th><th>Term</th><th>Schedule</th><th>Instructor</th><th>Room</th><th>Status</th><th>Actions</th></tr>
+      </thead>
+      <tbody>
+        {% for enr in enrollments %}
+        <tr>
+          <td>
+            <div class="fw-semibold">{{ enr.section.course.code }}</div>
+            <small class="text-muted">{{ enr.section.course.title }}</small>
+          </td>
+          <td>{{ enr.section.section_code }}</td>
+          <td><small>{{ enr.section.term.name }}</small></td>
+          <td>
+            <small class="d-block">{{ enr.section.get_day_of_week_display }}</small>
+            <small>{{ enr.section.start_time|time:"H:i" }} – {{ enr.section.end_time|time:"H:i" }}</small>
+          </td>
+          <td><small>{{ enr.section.instructor.get_full_name|default:"TBA" }}</small></td>
+          <td><small>{{ enr.section.classroom|default:"TBA" }}</small></td>
+          <td>
+            <span class="badge badge-status-{{ enr.status }}">{{ enr.get_status_display }}</span>
+            {% if enr.status == 'waitlisted' %}<small class="text-muted d-block">Position #{{ enr.waitlist_position }}</small>{% endif %}
+          </td>
+          <td>
+            {% if enr.status == 'enrolled' %}
+              <a href="{% url 'enrollment:drop_course' enr.pk %}" class="btn btn-sm btn-outline-danger">Drop</a>
+              <a href="{% url 'enrollment:withdraw_course' enr.pk %}" class="btn btn-sm btn-outline-secondary ms-1">Withdraw</a>
+            {% elif enr.status == 'waitlisted' %}
+              <a href="{% url 'enrollment:drop_course' enr.pk %}" class="btn btn-sm btn-outline-danger">Remove</a>
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% else %}
+<div class="card text-center py-5 text-muted">
+  <i class="bi bi-calendar-x fs-2 d-block mb-2"></i>
+  No active enrollments. <a href="{% url 'courses:catalog' %}">Browse courses</a> to register.
+</div>
+{% endif %}
+{% endblock %}

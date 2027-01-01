@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-7">
+    <h4 class="fw-bold mb-4"><i class="bi bi-pencil-square me-2"></i>Request Profile Change</h4>
+    <div class="alert alert-info small">
+      <i class="bi bi-info-circle me-2"></i>
+      Changes to identity fields (name, national ID, date of birth) require administrative approval.
+      Your current profile will not change until a registrar approves the request.
+    </div>
+    <div class="card p-4">
+      <form method="post">
+        {% csrf_token %}
+        {% for field in form %}
+        <div class="mb-3">
+          <label class="form-label fw-semibold">{{ field.label }}</label>
+          {{ field }}
+          {% if field.errors %}<div class="text-danger small mt-1">{{ field.errors }}</div>{% endif %}
+        </div>
+        {% endfor %}
+        <div class="d-flex gap-2 mt-2">
+          <button type="submit" class="btn text-white px-4" style="background:var(--srs-primary)">Submit Request</button>
+          <a href="{% url 'students:profile_detail' %}" class="btn btn-outline-secondary px-4">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
